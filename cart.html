@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="PetSupply Plus UI Prototype" name="description"/>
+<title>Product Details | PetSupply Plus</title>
+<link href="assets/styles.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+<div class="container header-inner">
+<a aria-label="PetSupply Plus Home" class="brand" href="index.html">
+<span aria-hidden="true" class="brand-badge"></span>
+<span>
+        PetSupply Plus
+        <small>Responsive E‑commerce UI Prototype</small>
+</span>
+</a>
+<div class="nav-right">
+<nav aria-label="Primary">
+<ul>
+<li><a data-page="index.html" href="index.html">Home</a></li>
+<li><a data-page="categories.html" href="categories.html">Shop</a></li>
+<li><a data-page="cart.html" href="cart.html">Cart <span class="badge is-hidden" data-cart-badge="">0</span></a></li>
+<li><a data-page="order-status.html" href="order-status.html">Track Order</a></li>
+<li><a data-page="chat.html" href="chat.html">Chat</a></li>
+<li><a data-page="about.html" href="about.html">About</a></li>
+<li><a data-page="contact.html" href="contact.html">Contact</a></li>
+<li><a data-page="faq.html" href="faq.html">FAQ</a></li>
+</ul>
+</nav>
+</div>
+</div>
+</header>
+<main class="container" id="main">
+<nav aria-label="Breadcrumbs" class="breadcrumbs"><a href="index.html">Home</a> / <a href="categories.html">Shop</a> / <span aria-current="page">Product</span></nav>
+<h1 class="mb-6 m0">Product Details</h1>
+<p class="muted mb-14 m0">This page demonstrates a product detail layout (UI prototype).</p>
+<section class="grid">
+<div class="col-6">
+<div class="card">
+<div class="thumb pad-14">
+<img alt="Sample product image" src="images/prod-01.svg"/>
+</div>
+</div>
+</div>
+<div class="col-6">
+<div class="card pad">
+<h2 class="mb-6 m0">PawPower Dental Chews</h2>
+<div class="muted small">SKU: DOG-001 • In stock (sample)</div>
+<p class="muted">A tasty chew designed to support dental health. Sample description for prototype layout.</p>
+<div class="flex-between">
+<div class="price">$12.99</div>
+<span class="small muted">Free shipping over $35</span>
+</div>
+<div class="form-grid">
+<div>
+<label for="size">Size</label>
+<select id="size" name="size">
+<option>Small</option><option>Medium</option><option>Large</option>
+</select>
+</div>
+<div>
+<label for="qty">Quantity</label>
+<select id="qty" name="qty">
+<option>1</option><option>2</option><option>3</option><option>4</option>
+</select>
+</div>
+</div>
+<div class="mt-12 flex-between">
+<button class="btn green" data-add-to-cart="" data-id="DOG-001" data-name="PawPower Dental Chews" data-price="12.99" data-sku="DOG-001" type="button">Add to Cart</button>
+<a class="btn" href="category-dog.html">Back to Dog Supplies</a>
+</div>
+<div class="notice">
+<strong>Note:</strong> This is UI only. Selection fields are for prototype demonstration.
+      </div>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container footer-inner">
+<div>
+<strong>© 2026 PetSupply Plus</strong> — UI Prototype (no backend functionality)
+    </div>
+<div>
+      Last updated: February 12, 2026 • <a href="mailto:aroberts@petsupplyplus.com">aroberts@petsupplyplus.com</a> • <a href="sitemap.html">Site Map</a> • <a href="concept.html">Concept</a> • <a href="wireframes.html">Wireframes</a>
+</div>
+</div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

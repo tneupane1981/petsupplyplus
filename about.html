@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="PetSupply Plus UI Prototype" name="description"/>
+<title>Chat | PetSupply Plus</title>
+<link href="assets/styles.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+<div class="container header-inner">
+<a aria-label="PetSupply Plus Home" class="brand" href="index.html">
+<span aria-hidden="true" class="brand-badge"></span>
+<span>
+        PetSupply Plus
+        <small>Responsive E‑commerce UI Prototype</small>
+</span>
+</a>
+<div class="nav-right">
+<nav aria-label="Primary">
+<ul>
+<li><a data-page="index.html" href="index.html">Home</a></li>
+<li><a data-page="categories.html" href="categories.html">Shop</a></li>
+<li><a data-page="cart.html" href="cart.html">Cart <span class="badge is-hidden" data-cart-badge="">0</span></a></li>
+<li><a data-page="order-status.html" href="order-status.html">Track Order</a></li>
+<li><a data-page="chat.html" href="chat.html">Chat</a></li>
+<li><a data-page="about.html" href="about.html">About</a></li>
+<li><a data-page="contact.html" href="contact.html">Contact</a></li>
+<li><a data-page="faq.html" href="faq.html">FAQ</a></li>
+</ul>
+</nav>
+</div>
+</div>
+</header>
+<main class="container" id="main">
+<nav aria-label="Breadcrumbs" class="breadcrumbs"><a href="index.html">Home</a> / <span aria-current="page">Chat</span></nav>
+<h1 class="mb-6 m0">Customer Service Chat (UI)</h1>
+<p class="muted mb-14 m0">This page demonstrates a chat interface for customers (UI only).</p>
+<section class="grid">
+<div class="col-8">
+<div class="card pad chatbox">
+<div aria-label="Chat window" class="chat-window">
+<div class="bubble agent"><strong>Agent:</strong> Hi! Welcome to PetSupply Plus. How can I help today?</div>
+<div class="bubble user"><strong>You:</strong> I want to track my order.</div>
+<div class="bubble agent"><strong>Agent:</strong> Sure — you can use our self‑service tracker. I can also help if you share your order number.</div>
+<div class="bubble user"><strong>You:</strong> Thanks!</div>
+</div>
+<div class="chat-input">
+<input aria-label="Chat message input" placeholder="Type a message (UI)" type="text"/>
+<button class="btn primary" type="button">Send</button>
+</div>
+<div class="help">Prototype only — sending messages is not connected to a real service.</div>
+</div>
+</div>
+<div class="col-4">
+<div class="card pad">
+<h3 class="m0">Quick topics</h3>
+<div class="flex-between">
+<a class="btn" href="order-status.html">Track order</a>
+<a class="btn" href="faq.html">Returns</a>
+<a class="btn" href="contact.html">Contact</a>
+</div>
+<div class="notice mt-12">Hours: 9 AM–5 PM (sample)</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container footer-inner">
+<div>
+<strong>© 2026 PetSupply Plus</strong> — UI Prototype (no backend functionality)
+    </div>
+<div>
+      Last updated: February 12, 2026 • <a href="mailto:aroberts@petsupplyplus.com">aroberts@petsupplyplus.com</a> • <a href="sitemap.html">Site Map</a> • <a href="concept.html">Concept</a> • <a href="wireframes.html">Wireframes</a>
+</div>
+</div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

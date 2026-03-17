@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="PetSupply Plus UI Prototype" name="description"/>
+<title>Contact | PetSupply Plus</title>
+<link href="assets/styles.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+<div class="container header-inner">
+<a aria-label="PetSupply Plus Home" class="brand" href="index.html">
+<span aria-hidden="true" class="brand-badge"></span>
+<span>
+        PetSupply Plus
+        <small>Responsive E‑commerce UI Prototype</small>
+</span>
+</a>
+<div class="nav-right">
+<nav aria-label="Primary">
+<ul>
+<li><a data-page="index.html" href="index.html">Home</a></li>
+<li><a data-page="categories.html" href="categories.html">Shop</a></li>
+<li><a data-page="cart.html" href="cart.html">Cart <span class="badge is-hidden" data-cart-badge="">0</span></a></li>
+<li><a data-page="order-status.html" href="order-status.html">Track Order</a></li>
+<li><a data-page="chat.html" href="chat.html">Chat</a></li>
+<li><a data-page="about.html" href="about.html">About</a></li>
+<li><a data-page="contact.html" href="contact.html">Contact</a></li>
+<li><a data-page="faq.html" href="faq.html">FAQ</a></li>
+</ul>
+</nav>
+</div>
+</div>
+</header>
+<main class="container" id="main">
+<nav aria-label="Breadcrumbs" class="breadcrumbs"><a href="index.html">Home</a> / <span aria-current="page">Contact</span></nav>
+<h1 class="mb-6 m0">Contact Us</h1>
+<p class="muted mb-14 m0">This page includes a contact form (UI only).</p>
+<section class="grid">
+<div class="col-8">
+<div class="card pad">
+<form action="contact.html#sent" method="get">
+<div class="form-grid">
+<div><label for="name">Full name</label><input id="name" name="name" placeholder="Tulsi Neupane" required=""/></div>
+<div><label for="email2">Email</label><input id="email2" name="email" placeholder="you@example.com" required="" type="email"/></div>
+</div>
+<div class="mt-12">
+<label for="topic">Topic</label>
+<select id="topic" name="topic">
+<option>Order question</option><option>Returns</option><option>Product information</option><option>Other</option>
+</select>
+</div>
+<div class="mt-12">
+<label for="msg">Message</label>
+<textarea id="msg" name="message" placeholder="Write your message (UI only)…"></textarea>
+</div>
+<div class="flex-between">
+<button class="btn primary" type="submit">Send Message</button>
+<a class="btn" href="chat.html">Chat instead</a>
+</div>
+</form>
+<div class="notice mt-12" id="sent">
+<strong>Prototype message:</strong> Thank you! Your message would be sent in a real system.
+      </div>
+</div>
+</div>
+<div class="col-4">
+<div class="card pad">
+<h3 class="m0">Contact details</h3>
+<p class="muted small m0">
+        Email: <a href="mailto:aroberts@petsupplyplus.com">aroberts@petsupplyplus.com</a><br/>
+        Phone: (555) 555‑5555 (sample)<br/>
+        Address: Fort Worth, TX (sample)
+      </p>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container footer-inner">
+<div>
+<strong>© 2026 PetSupply Plus</strong> — UI Prototype (no backend functionality)
+    </div>
+<div>
+      Last updated: February 12, 2026 • <a href="mailto:aroberts@petsupplyplus.com">aroberts@petsupplyplus.com</a> • <a href="sitemap.html">Site Map</a> • <a href="concept.html">Concept</a> • <a href="wireframes.html">Wireframes</a>
+</div>
+</div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

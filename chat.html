@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="PetSupply Plus UI Prototype" name="description"/>
+<title>Track Order | PetSupply Plus</title>
+<link href="assets/styles.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+<div class="container header-inner">
+<a aria-label="PetSupply Plus Home" class="brand" href="index.html">
+<span aria-hidden="true" class="brand-badge"></span>
+<span>
+        PetSupply Plus
+        <small>Responsive E‑commerce UI Prototype</small>
+</span>
+</a>
+<div class="nav-right">
+<nav aria-label="Primary">
+<ul>
+<li><a data-page="index.html" href="index.html">Home</a></li>
+<li><a data-page="categories.html" href="categories.html">Shop</a></li>
+<li><a data-page="cart.html" href="cart.html">Cart <span class="badge is-hidden" data-cart-badge="">0</span></a></li>
+<li><a data-page="order-status.html" href="order-status.html">Track Order</a></li>
+<li><a data-page="chat.html" href="chat.html">Chat</a></li>
+<li><a data-page="about.html" href="about.html">About</a></li>
+<li><a data-page="contact.html" href="contact.html">Contact</a></li>
+<li><a data-page="faq.html" href="faq.html">FAQ</a></li>
+</ul>
+</nav>
+</div>
+</div>
+</header>
+<main class="container" id="main">
+<nav aria-label="Breadcrumbs" class="breadcrumbs"><a href="index.html">Home</a> / <span aria-current="page">Track Order</span></nav>
+<h1 class="mb-6 m0">Order Status (Self‑Service)</h1>
+<p class="muted mb-14 m0">Enter your order number and email/phone to view status (UI only).</p>
+<section class="grid">
+<div class="col-6">
+<div class="card pad">
+<form action="#result" method="get">
+<div><label for="ord">Order number</label><input id="ord" name="ord" placeholder="PSP-123456" required=""/></div>
+<div class="mt-12"><label for="lookup">Email or phone</label><input id="lookup" name="lookup" placeholder="jane@example.com" required=""/></div>
+<div class="flex-between">
+<button class="btn primary" type="submit">Check Status</button>
+<a class="btn" href="chat.html">Need help? Chat</a>
+</div>
+</form>
+<p class="help">Prototype: form demonstrates fields and UI flow. Results below are sample.</p>
+</div>
+</div>
+<div class="col-6" id="result">
+<div class="card pad">
+<h2 class="m0 fs-18">Sample status display</h2>
+<table aria-label="Order status table" class="table">
+<tr><th>Status</th><td><strong>Shipped</strong></td></tr>
+<tr><th>Carrier</th><td>UPS (sample)</td></tr>
+<tr><th>Estimated delivery</th><td>2–3 business days</td></tr>
+<tr><th>Last update</th><td>February 12, 2026</td></tr>
+</table>
+<div class="mt-12 flex-between">
+<button class="btn" type="button">Request Cancellation (UI)</button>
+<button class="btn" type="button">Report an Issue (UI)</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container footer-inner">
+<div>
+<strong>© 2026 PetSupply Plus</strong> — UI Prototype (no backend functionality)
+    </div>
+<div>
+      Last updated: February 12, 2026 • <a href="mailto:aroberts@petsupplyplus.com">aroberts@petsupplyplus.com</a> • <a href="sitemap.html">Site Map</a> • <a href="concept.html">Concept</a> • <a href="wireframes.html">Wireframes</a>
+</div>
+</div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
